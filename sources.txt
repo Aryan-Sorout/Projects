@@ -1,0 +1,7 @@
+ipl.zip https://cricsheet.org/downloads/ipl_json.zip
+stocks.csv https://raw.githubusercontent.com/plotly/datasets/master/stockdata.csv
+fraud.csv https://storage.googleapis.com/download.tensorflow.org/data/creditcard.csv
+retail.zip https://archive.ics.uci.edu/static/public/352/online+retail.zip
+jobs.csv https://raw.githubusercontent.com/DebrajAdhikary5/naukri_com_job_analysis/HEAD/naukri_com-job_sample.csv
+blink.xlsx https://raw.githubusercontent.com/Tejassrivastava8/Blinkit-Data-Analysis/main/BlinkIT%20Grocery%20Data.xlsx
+tel.csv https://raw.githubusercontent.com/IBM/telco-customer-churn-on-icp4d/master/data/Telco-Customer-Churn.csv
