@@ -1,4 +1,16 @@
-# Aryan Sorout | Fieldwork
+# Aryan Sorout | AI & Data Analytics
+
+[Interactive dashboards](#fieldwork) · [Standalone projects](#standalone-projects) · [Code and tests](#engineering) · [College coursework](https://github.com/Aryan-Sorout/DS/tree/main/College)
+
+## Selected work
+
+| Project | Decision | Result |
+| --- | --- | --- |
+| [Fraud detection](METHODS.md#fraud-and-churn) | How many payments should analysts review? | The top 280 flags captured 173 of 211 fraud cases. This exploratory result uses the same time window for model refinement and evaluation. |
+| [Customer retention SQL](https://github.com/Aryan-Sorout/retention-sql) | When did repeat buying fall? | First-month retention dropped from 45.6% to 34.1% between two simulated cohorts. [Inspect the query](https://github.com/Aryan-Sorout/retention-sql/blob/main/cohorts.sql). |
+| [Air traffic forecasting](https://github.com/Aryan-Sorout/traffic-forecast) | When is a seasonal baseline enough? | Ridge regression cut average error by about 30% across five annual forecasts, but lost to the baseline in 1958. |
+
+## Fieldwork
 
 Ten interactive projects in applied AI and analytics. Start with the fraud queue and change the review budget from 280 to 700. The extra 420 reviews uncover only 11 more fraud cases in the historical sample.
 
@@ -8,7 +20,7 @@ Save the HTML file and open it in a browser. The three document and interview to
 
 ![Fraud operations dashboard comparing two models at a fixed review capacity](preview.png)
 
-## Project guide
+### Project guide
 
 | View | What to try | Implementation |
 |---|---|---|
@@ -46,7 +58,7 @@ For optional generation, start Ollama on the same host and set `OLLAMA_MODEL` to
 
 Run `python -m unittest discover -s tests`. For layout checks, install Playwright with `python -m pip install playwright` and run `python tests/browser.py` with the server running on port 8172 and Chromium at /usr/bin/chromium.
 
-## Earlier projects
+## Standalone projects
 
 | Project | Question | Tools |
 | --- | --- | --- |
@@ -57,7 +69,7 @@ Run `python -m unittest discover -s tests`. For layout checks, install Playwrigh
 | [Checkout experiment](https://github.com/Aryan-Sorout/checkout-test) | Do refunds change the launch decision in a simulated trial? | SciPy, A/B testing |
 | [Speech recognition](https://github.com/Aryan-Sorout/Speech-Recognition) | How can a browser transcribe speech? | JavaScript, HTML, CSS |
 
-[Complete analysis reports and charts](https://github.com/Aryan-Sorout/DS/tree/main/Projects/AI-Analytics)
+[Reproduce the five Python and SQL case studies together](https://github.com/Aryan-Sorout/DS/tree/main/Projects/AI-Analytics)
 
 ## Selected results
 
